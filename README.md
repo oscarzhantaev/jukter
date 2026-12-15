@@ -6,7 +6,7 @@ Jukter connects users with cargo and transport services in just a few clicks. Th
 
 <h3>🖼 Preview</h3>
 
-![jukter](https://github.com/oscar223Po/jukter/assets/99406219/a9d7b073-e172-4434-94a9-08736f0e8d91)
+![jukter](https://github.com/oscarzhantaev/jukter/assets/99406219/a9d7b073-e172-4434-94a9-08736f0e8d91)
 
 ---
 
